@@ -1,25 +1,29 @@
 import reader
-import datetime
+from datetime import datetime
+import config
 
 csv_content_raeder = reader.csv_reader()
 
 def external_ip(ip):
     try:
-        return ip.startswith(config.internal_ip)
+        return not ip.startswith(config.internal_ip)
     except Exception:
-        return False
+        return "False"
+
 
 def sensitive_port_(port):
     try:
         return port in config.sensitive_port
     except Exception:
-        return False
+        return 9
+
 
 def over_size(size):
     try:
         return size > config.large_packet
     except Exception:
         return False
+
 
 def night_activity(activity_time):
     try:
