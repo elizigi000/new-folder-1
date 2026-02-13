@@ -1,5 +1,5 @@
 import csv
-import datetime
+
 
 csv_path = r"C:\Users\Zigi770\Desktop\data\new folder 1\log.csv"
 json_report = r"C:\Users\Zigi770\Desktop\data\new folder 1\report.json"
@@ -11,6 +11,6 @@ sensitive_port = ("22","3389","23")
 large_packet = 5000
 
 
-start_time = datetime.time(00,00)
-end_time = datetime.time(6,00)
+start_time = 0
+end_time = 6
 
